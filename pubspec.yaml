@@ -1,0 +1,14 @@
+name: weather_app
+description: A simple weather app with city search functionality.
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  google_fonts: ^6.1.0
+
+flutter:
+  uses-material-design: true
